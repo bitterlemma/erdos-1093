@@ -1,0 +1,8 @@
+PROV mode=all-n src_sha256=65230e11350043044683e3b52b42e1dba6b76d19bdbbded8f57a114fb38a6939 exe_sha256=6abadbfe2120917cd198f791006dfb519f2cd9da6891c1be9007f5d6cc5bd9cb arch=arm64 kmin=136 kmax=136 argv=./enumerate256_cert 136 136 --all-n
+PROVCC Apple LLVM 17.0.0 (clang-1700.6.4.2)
+PROVBUILD cc -O3 -DSRC_SHA256=<sha256 of enumerate256_cert.c> -DBUILD_CMD=<this line> -o enumerate256_cert enumerate256_cert.c  [build_cert.sh]
+k=136 candidates=7170780304 good=272 posdef_hits=3 overflow=0 COMPLETE
+CERT k=136 ndiv=7170780304 sigma=397425995973075162 maxdiv=404539191403121660627263025994085601082000 nposdef=272 nhits=3 maxhits=100000
+  RESULT k=136 N=136 d=136
+  RESULT k=136 N=137 d=135
+  RESULT k=136 N=11665201258379042011335164 d=1

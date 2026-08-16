@@ -1,0 +1,537 @@
+HEADER klo=2 khi=160 cap_violations=0 leaf_mismatch=0 overflow=0
+K k=2 candidates=4 good=3 distinct_hits=2 COMPLETE
+RESULT k=2 N=2 d=2
+RESULT k=2 N=3 d=1
+K k=3 candidates=8 good=4 distinct_hits=2 COMPLETE
+RESULT k=3 N=3 d=3
+RESULT k=3 N=7 d=1
+K k=4 candidates=18 good=11 distinct_hits=5 COMPLETE
+RESULT k=4 N=4 d=4
+RESULT k=4 N=5 d=3
+RESULT k=4 N=7 d=2
+RESULT k=4 N=13 d=1
+RESULT k=4 N=14 d=1
+K k=5 candidates=24 good=6 distinct_hits=2 COMPLETE
+RESULT k=5 N=5 d=5
+RESULT k=5 N=23 d=1
+K k=6 candidates=48 good=12 distinct_hits=3 COMPLETE
+RESULT k=6 N=6 d=6
+RESULT k=6 N=7 d=5
+RESULT k=6 N=62 d=1
+K k=7 candidates=48 good=8 distinct_hits=2 COMPLETE
+RESULT k=7 N=7 d=7
+RESULT k=7 N=143 d=1
+K k=8 candidates=88 good=12 distinct_hits=4 COMPLETE
+RESULT k=8 N=8 d=8
+RESULT k=8 N=44 d=2
+RESULT k=8 N=89 d=1
+RESULT k=8 N=143 d=1
+K k=9 candidates=138 good=11 distinct_hits=3 COMPLETE
+RESULT k=9 N=9 d=9
+RESULT k=9 N=319 d=1
+RESULT k=9 N=509 d=1
+K k=10 candidates=216 good=36 distinct_hits=14 COMPLETE
+RESULT k=10 N=10 d=10
+RESULT k=10 N=11 d=9
+RESULT k=10 N=46 d=3
+RESULT k=10 N=47 d=3
+RESULT k=10 N=74 d=2
+RESULT k=10 N=94 d=1
+RESULT k=10 N=95 d=1
+RESULT k=10 N=122 d=1
+RESULT k=10 N=187 d=1
+RESULT k=10 N=286 d=1
+RESULT k=10 N=319 d=1
+RESULT k=10 N=362 d=1
+RESULT k=10 N=367 d=1
+RESULT k=10 N=635 d=1
+K k=11 candidates=208 good=16 distinct_hits=3 COMPLETE
+RESULT k=11 N=11 d=11
+RESULT k=11 N=47 d=4
+RESULT k=11 N=1391 d=1
+K k=12 candidates=348 good=30 distinct_hits=8 COMPLETE
+RESULT k=12 N=12 d=12
+RESULT k=12 N=13 d=11
+RESULT k=12 N=174 d=2
+RESULT k=12 N=188 d=1
+RESULT k=12 N=237 d=1
+RESULT k=12 N=797 d=1
+RESULT k=12 N=3967 d=1
+RESULT k=12 N=5549 d=1
+K k=13 candidates=300 good=13 distinct_hits=1 COMPLETE
+RESULT k=13 N=13 d=13
+K k=14 candidates=408 good=17 distinct_hits=3 COMPLETE
+RESULT k=14 N=14 d=14
+RESULT k=14 N=239 d=2
+RESULT k=14 N=719 d=1
+K k=15 candidates=552 good=21 distinct_hits=7 COMPLETE
+RESULT k=15 N=15 d=15
+RESULT k=15 N=719 d=1
+RESULT k=15 N=799 d=1
+RESULT k=15 N=2319 d=1
+RESULT k=15 N=3967 d=1
+RESULT k=15 N=5471 d=1
+RESULT k=15 N=10015 d=1
+K k=16 candidates=930 good=47 distinct_hits=16 COMPLETE
+RESULT k=16 N=16 d=16
+RESULT k=16 N=17 d=15
+RESULT k=16 N=241 d=3
+RESULT k=16 N=566 d=1
+RESULT k=16 N=1241 d=1
+RESULT k=16 N=1591 d=1
+RESULT k=16 N=1592 d=1
+RESULT k=16 N=2293 d=1
+RESULT k=16 N=2294 d=1
+RESULT k=16 N=8017 d=1
+RESULT k=16 N=8018 d=1
+RESULT k=16 N=11447 d=1
+RESULT k=16 N=20599 d=1
+RESULT k=16 N=25748 d=1
+RESULT k=16 N=102967 d=1
+RESULT k=16 N=102968 d=1
+K k=17 candidates=808 good=18 distinct_hits=2 COMPLETE
+RESULT k=17 N=17 d=17
+RESULT k=17 N=74267 d=1
+K k=18 candidates=1368 good=39 distinct_hits=6 COMPLETE
+RESULT k=18 N=18 d=18
+RESULT k=18 N=19 d=17
+RESULT k=18 N=5718 d=1
+RESULT k=18 N=20599 d=1
+RESULT k=18 N=36474 d=1
+RESULT k=18 N=350074 d=1
+K k=19 candidates=1188 good=20 distinct_hits=2 COMPLETE
+RESULT k=19 N=19 d=19
+RESULT k=19 N=2099 d=1
+K k=20 candidates=1884 good=20 distinct_hits=1 COMPLETE
+RESULT k=20 N=20 d=20
+K k=21 candidates=2552 good=21 distinct_hits=1 COMPLETE
+RESULT k=21 N=21 d=21
+K k=22 candidates=2888 good=43 distinct_hits=2 COMPLETE
+RESULT k=22 N=22 d=22
+RESULT k=22 N=23 d=21
+K k=23 candidates=2132 good=24 distinct_hits=2 COMPLETE
+RESULT k=23 N=23 d=23
+RESULT k=23 N=35423 d=1
+K k=24 candidates=3920 good=24 distinct_hits=1 COMPLETE
+RESULT k=24 N=24 d=24
+K k=25 candidates=4446 good=28 distinct_hits=2 COMPLETE
+RESULT k=25 N=25 d=25
+RESULT k=25 N=2105 d=3
+K k=26 candidates=4848 good=28 distinct_hits=3 COMPLETE
+RESULT k=26 N=26 d=26
+RESULT k=26 N=76922 d=1
+RESULT k=26 N=177659 d=1
+K k=27 candidates=7000 good=36 distinct_hits=7 COMPLETE
+RESULT k=27 N=27 d=27
+RESULT k=27 N=1119 d=3
+RESULT k=27 N=2239 d=1
+RESULT k=27 N=5179 d=2
+RESULT k=27 N=49279 d=1
+RESULT k=27 N=3834683 d=1
+RESULT k=27 N=70204063 d=1
+K k=28 candidates=12276 good=89 distinct_hits=26 COMPLETE
+RESULT k=28 N=28 d=28
+RESULT k=28 N=29 d=27
+RESULT k=28 N=284 d=9
+RESULT k=28 N=2239 d=1
+RESULT k=28 N=8413 d=2
+RESULT k=28 N=8414 d=2
+RESULT k=28 N=20479 d=1
+RESULT k=28 N=22813 d=1
+RESULT k=28 N=49279 d=1
+RESULT k=28 N=150718 d=1
+RESULT k=28 N=153404 d=1
+RESULT k=28 N=218974 d=1
+RESULT k=28 N=225244 d=1
+RESULT k=28 N=281533 d=1
+RESULT k=28 N=434719 d=1
+RESULT k=28 N=469214 d=1
+RESULT k=28 N=1285213 d=1
+RESULT k=28 N=1285214 d=1
+RESULT k=28 N=1352093 d=1
+RESULT k=28 N=2713213 d=1
+RESULT k=28 N=2713214 d=1
+RESULT k=28 N=16046653 d=1
+RESULT k=28 N=22465309 d=1
+RESULT k=28 N=70204063 d=1
+RESULT k=28 N=187210813 d=1
+RESULT k=28 N=187210814 d=1
+K k=29 candidates=9916 good=29 distinct_hits=1 COMPLETE
+RESULT k=29 N=29 d=29
+K k=30 candidates=12880 good=67 distinct_hits=10 COMPLETE
+RESULT k=30 N=30 d=30
+RESULT k=30 N=31 d=29
+RESULT k=30 N=3834687 d=1
+RESULT k=30 N=4750206 d=1
+RESULT k=30 N=13572799 d=1
+RESULT k=30 N=17235294 d=1
+RESULT k=30 N=26613311 d=1
+RESULT k=30 N=40820414 d=1
+RESULT k=30 N=40820415 d=1
+RESULT k=30 N=775587614 d=1
+K k=31 candidates=9284 good=31 distinct_hits=1 COMPLETE
+RESULT k=31 N=31 d=31
+K k=32 candidates=17604 good=34 distinct_hits=3 COMPLETE
+RESULT k=32 N=32 d=32
+RESULT k=32 N=371942 d=1
+RESULT k=32 N=1828859 d=1
+K k=33 candidates=22984 good=36 distinct_hits=2 COMPLETE
+RESULT k=33 N=33 d=33
+RESULT k=33 N=6459 d=3
+K k=34 candidates=25192 good=36 distinct_hits=3 COMPLETE
+RESULT k=34 N=34 d=34
+RESULT k=34 N=69614 d=1
+RESULT k=34 N=657719 d=1
+K k=35 candidates=33320 good=37 distinct_hits=3 COMPLETE
+RESULT k=35 N=35 d=35
+RESULT k=35 N=236663 d=1
+RESULT k=35 N=1869047 d=1
+K k=36 candidates=47114 good=85 distinct_hits=16 COMPLETE
+RESULT k=36 N=36 d=36
+RESULT k=36 N=37 d=35
+RESULT k=36 N=239797 d=1
+RESULT k=36 N=336621 d=1
+RESULT k=36 N=1828863 d=1
+RESULT k=36 N=1869047 d=1
+RESULT k=36 N=4352423 d=1
+RESULT k=36 N=69537661 d=1
+RESULT k=36 N=69537662 d=1
+RESULT k=36 N=97582118 d=1
+RESULT k=36 N=261813614 d=1
+RESULT k=36 N=300402671 d=1
+RESULT k=36 N=1296447917 d=1
+RESULT k=36 N=1296447918 d=1
+RESULT k=36 N=2634716718 d=1
+RESULT k=36 N=7425110718 d=1
+K k=37 candidates=38984 good=37 distinct_hits=1 COMPLETE
+RESULT k=37 N=37 d=37
+K k=38 candidates=42656 good=39 distinct_hits=2 COMPLETE
+RESULT k=38 N=38 d=38
+RESULT k=38 N=40465463 d=1
+K k=39 candidates=48536 good=44 distinct_hits=6 COMPLETE
+RESULT k=39 N=39 d=39
+RESULT k=39 N=5776999 d=1
+RESULT k=39 N=13161839 d=1
+RESULT k=39 N=151479719 d=1
+RESULT k=39 N=228986799 d=1
+RESULT k=39 N=11732392319 d=1
+K k=40 candidates=70864 good=88 distinct_hits=11 COMPLETE
+RESULT k=40 N=40 d=40
+RESULT k=40 N=41 d=39
+RESULT k=40 N=96620 d=1
+RESULT k=40 N=4171067 d=1
+RESULT k=40 N=37396798 d=1
+RESULT k=40 N=117929965 d=1
+RESULT k=40 N=228986798 d=1
+RESULT k=40 N=652046569 d=1
+RESULT k=40 N=698703290 d=1
+RESULT k=40 N=18379537195 d=1
+RESULT k=40 N=18379537196 d=1
+K k=41 candidates=54788 good=42 distinct_hits=2 COMPLETE
+RESULT k=41 N=41 d=41
+RESULT k=41 N=3017321 d=1
+K k=42 candidates=86448 good=85 distinct_hits=3 COMPLETE
+RESULT k=42 N=42 d=42
+RESULT k=42 N=43 d=41
+RESULT k=42 N=96622 d=2
+K k=43 candidates=63300 good=43 distinct_hits=1 COMPLETE
+RESULT k=43 N=43 d=43
+K k=44 candidates=83044 good=44 distinct_hits=1 COMPLETE
+RESULT k=44 N=44 d=44
+K k=45 candidates=124948 good=45 distinct_hits=1 COMPLETE
+RESULT k=45 N=45 d=45
+K k=46 candidates=123272 good=92 distinct_hits=3 COMPLETE
+RESULT k=46 N=46 d=46
+RESULT k=46 N=47 d=45
+RESULT k=46 N=692222 d=1
+K k=47 candidates=81924 good=47 distinct_hits=1 COMPLETE
+RESULT k=47 N=47 d=47
+K k=48 candidates=138044 good=49 distinct_hits=2 COMPLETE
+RESULT k=48 N=48 d=48
+RESULT k=48 N=26687672013624 d=1
+K k=49 candidates=148794 good=49 distinct_hits=1 COMPLETE
+RESULT k=49 N=49 d=49
+K k=50 candidates=208344 good=50 distinct_hits=1 COMPLETE
+RESULT k=50 N=50 d=50
+K k=51 candidates=266216 good=51 distinct_hits=1 COMPLETE
+RESULT k=51 N=51 d=51
+K k=52 candidates=338356 good=108 distinct_hits=7 COMPLETE
+RESULT k=52 N=52 d=52
+RESULT k=52 N=53 d=51
+RESULT k=52 N=17692343 d=1
+RESULT k=52 N=23836084 d=1
+RESULT k=52 N=364728823 d=1
+RESULT k=52 N=2083691314934 d=1
+RESULT k=52 N=25081469531324 d=1
+K k=53 candidates=235196 good=53 distinct_hits=1 COMPLETE
+RESULT k=53 N=53 d=53
+K k=54 candidates=437584 good=54 distinct_hits=1 COMPLETE
+RESULT k=54 N=54 d=54
+K k=55 candidates=515592 good=55 distinct_hits=1 COMPLETE
+RESULT k=55 N=55 d=55
+K k=56 candidates=740176 good=56 distinct_hits=1 COMPLETE
+RESULT k=56 N=56 d=56
+K k=57 candidates=786632 good=60 distinct_hits=4 COMPLETE
+RESULT k=57 N=57 d=57
+RESULT k=57 N=561133817 d=1
+RESULT k=57 N=618031933 d=1
+RESULT k=57 N=498565957819 d=1
+K k=58 candidates=810408 good=126 distinct_hits=13 COMPLETE
+RESULT k=58 N=58 d=58
+RESULT k=58 N=59 d=57
+RESULT k=58 N=16794619 d=1
+RESULT k=58 N=28676734 d=1
+RESULT k=58 N=1589319934 d=1
+RESULT k=58 N=2052428219 d=1
+RESULT k=58 N=2385269114 d=1
+RESULT k=58 N=4398350459 d=1
+RESULT k=58 N=12678949498 d=1
+RESULT k=58 N=12678949499 d=1
+RESULT k=58 N=42659680319 d=1
+RESULT k=58 N=498565957819 d=1
+RESULT k=58 N=8251483160059 d=1
+K k=59 candidates=562868 good=60 distinct_hits=2 COMPLETE
+RESULT k=59 N=59 d=59
+RESULT k=59 N=12678949499 d=1
+K k=60 candidates=1043944 good=119 distinct_hits=2 COMPLETE
+RESULT k=60 N=60 d=60
+RESULT k=60 N=61 d=59
+K k=61 candidates=701652 good=61 distinct_hits=1 COMPLETE
+RESULT k=61 N=61 d=61
+K k=62 candidates=695384 good=62 distinct_hits=1 COMPLETE
+RESULT k=62 N=62 d=62
+K k=63 candidates=724300 good=63 distinct_hits=1 COMPLETE
+RESULT k=63 N=63 d=63
+K k=64 candidates=1383018 good=64 distinct_hits=1 COMPLETE
+RESULT k=64 N=64 d=64
+K k=65 candidates=1933792 good=68 distinct_hits=4 COMPLETE
+RESULT k=65 N=65 d=65
+RESULT k=65 N=113642398319 d=1
+RESULT k=65 N=215662310621 d=1
+RESULT k=65 N=1748704870373 d=1
+K k=66 candidates=2759888 good=133 distinct_hits=4 COMPLETE
+RESULT k=66 N=66 d=66
+RESULT k=66 N=67 d=65
+RESULT k=66 N=138143173371874 d=1
+RESULT k=66 N=345496076602971874 d=1
+K k=67 candidates=2101508 good=67 distinct_hits=1 COMPLETE
+RESULT k=67 N=67 d=67
+K k=68 candidates=2406468 good=68 distinct_hits=1 COMPLETE
+RESULT k=68 N=68 d=68
+K k=69 candidates=2840888 good=69 distinct_hits=1 COMPLETE
+RESULT k=69 N=69 d=69
+K k=70 candidates=3769808 good=143 distinct_hits=6 COMPLETE
+RESULT k=70 N=70 d=70
+RESULT k=70 N=71 d=69
+RESULT k=70 N=6910212567374 d=1
+RESULT k=70 N=153619118501974 d=1
+RESULT k=70 N=1700140546689622 d=1
+RESULT k=70 N=314071326474420095 d=1
+K k=71 candidates=2579620 good=71 distinct_hits=1 COMPLETE
+RESULT k=71 N=71 d=71
+K k=72 candidates=4418952 good=143 distinct_hits=2 COMPLETE
+RESULT k=72 N=72 d=72
+RESULT k=72 N=73 d=71
+K k=73 candidates=3255548 good=73 distinct_hits=1 COMPLETE
+RESULT k=73 N=73 d=73
+K k=74 candidates=2907832 good=74 distinct_hits=1 COMPLETE
+RESULT k=74 N=74 d=74
+K k=75 candidates=4727820 good=75 distinct_hits=1 COMPLETE
+RESULT k=75 N=75 d=75
+K k=76 candidates=5549620 good=76 distinct_hits=1 COMPLETE
+RESULT k=76 N=76 d=76
+K k=77 candidates=6312408 good=77 distinct_hits=1 COMPLETE
+RESULT k=77 N=77 d=77
+K k=78 candidates=9921616 good=156 distinct_hits=3 COMPLETE
+RESULT k=78 N=78 d=78
+RESULT k=78 N=79 d=77
+RESULT k=78 N=47229486938863 d=1
+K k=79 candidates=6579876 good=79 distinct_hits=1 COMPLETE
+RESULT k=79 N=79 d=79
+K k=80 candidates=8790684 good=80 distinct_hits=1 COMPLETE
+RESULT k=80 N=80 d=80
+K k=81 candidates=14395870 good=81 distinct_hits=1 COMPLETE
+RESULT k=81 N=81 d=81
+K k=82 candidates=14273016 good=163 distinct_hits=2 COMPLETE
+RESULT k=82 N=82 d=82
+RESULT k=82 N=83 d=81
+K k=83 candidates=11199356 good=83 distinct_hits=1 COMPLETE
+RESULT k=83 N=83 d=83
+K k=84 candidates=15369368 good=84 distinct_hits=1 COMPLETE
+RESULT k=84 N=84 d=84
+K k=85 candidates=19279784 good=85 distinct_hits=1 COMPLETE
+RESULT k=85 N=85 d=85
+K k=86 candidates=18790952 good=86 distinct_hits=1 COMPLETE
+RESULT k=86 N=86 d=86
+K k=87 candidates=18066920 good=87 distinct_hits=1 COMPLETE
+RESULT k=87 N=87 d=87
+K k=88 candidates=27782864 good=175 distinct_hits=2 COMPLETE
+RESULT k=88 N=88 d=88
+RESULT k=88 N=89 d=87
+K k=89 candidates=20422660 good=89 distinct_hits=1 COMPLETE
+RESULT k=89 N=89 d=89
+K k=90 candidates=29067592 good=90 distinct_hits=1 COMPLETE
+RESULT k=90 N=90 d=90
+K k=91 candidates=38264392 good=91 distinct_hits=1 COMPLETE
+RESULT k=91 N=91 d=91
+K k=92 candidates=46894300 good=92 distinct_hits=1 COMPLETE
+RESULT k=92 N=92 d=92
+K k=93 candidates=43287416 good=93 distinct_hits=1 COMPLETE
+RESULT k=93 N=93 d=93
+K k=94 candidates=39685960 good=94 distinct_hits=1 COMPLETE
+RESULT k=94 N=94 d=94
+K k=95 candidates=47552552 good=96 distinct_hits=2 COMPLETE
+RESULT k=95 N=95 d=95
+RESULT k=95 N=216198140655426106847 d=1
+K k=96 candidates=74957752 good=193 distinct_hits=4 COMPLETE
+RESULT k=96 N=96 d=96
+RESULT k=96 N=97 d=95
+RESULT k=96 N=7097627778251372 d=1
+RESULT k=96 N=803511397376448532847 d=1
+K k=97 candidates=53477268 good=97 distinct_hits=1 COMPLETE
+RESULT k=97 N=97 d=97
+K k=98 candidates=69515508 good=98 distinct_hits=1 COMPLETE
+RESULT k=98 N=98 d=98
+K k=99 candidates=91738220 good=99 distinct_hits=1 COMPLETE
+RESULT k=99 N=99 d=99
+K k=100 candidates=154115874 good=200 distinct_hits=3 COMPLETE
+RESULT k=100 N=100 d=100
+RESULT k=100 N=101 d=99
+RESULT k=100 N=121557162475124854 d=1
+K k=101 candidates=116593544 good=101 distinct_hits=1 COMPLETE
+RESULT k=101 N=101 d=101
+K k=102 candidates=153063120 good=203 distinct_hits=2 COMPLETE
+RESULT k=102 N=102 d=102
+RESULT k=102 N=103 d=101
+K k=103 candidates=110855796 good=103 distinct_hits=1 COMPLETE
+RESULT k=103 N=103 d=103
+K k=104 candidates=164797616 good=104 distinct_hits=1 COMPLETE
+RESULT k=104 N=104 d=104
+K k=105 candidates=217832784 good=105 distinct_hits=1 COMPLETE
+RESULT k=105 N=105 d=105
+K k=106 candidates=196988744 good=212 distinct_hits=3 COMPLETE
+RESULT k=106 N=106 d=106
+RESULT k=106 N=107 d=105
+RESULT k=106 N=275204387105968945551700859 d=1
+K k=107 candidates=136091220 good=107 distinct_hits=1 COMPLETE
+RESULT k=107 N=107 d=107
+K k=108 candidates=202401832 good=215 distinct_hits=2 COMPLETE
+RESULT k=108 N=108 d=108
+RESULT k=108 N=109 d=107
+K k=109 candidates=143889540 good=109 distinct_hits=1 COMPLETE
+RESULT k=109 N=109 d=109
+K k=110 candidates=227541904 good=110 distinct_hits=1 COMPLETE
+RESULT k=110 N=110 d=110
+K k=111 candidates=197270280 good=111 distinct_hits=1 COMPLETE
+RESULT k=111 N=111 d=111
+K k=112 candidates=334575716 good=223 distinct_hits=2 COMPLETE
+RESULT k=112 N=112 d=112
+RESULT k=112 N=113 d=111
+K k=113 candidates=237083116 good=113 distinct_hits=1 COMPLETE
+RESULT k=113 N=113 d=113
+K k=114 candidates=289638928 good=114 distinct_hits=1 COMPLETE
+RESULT k=114 N=114 d=114
+K k=115 candidates=350553800 good=115 distinct_hits=1 COMPLETE
+RESULT k=115 N=115 d=115
+K k=116 candidates=412945724 good=116 distinct_hits=1 COMPLETE
+RESULT k=116 N=116 d=116
+K k=117 candidates=497974868 good=117 distinct_hits=1 COMPLETE
+RESULT k=117 N=117 d=117
+K k=118 candidates=450090312 good=118 distinct_hits=1 COMPLETE
+RESULT k=118 N=118 d=118
+K k=119 candidates=491117064 good=119 distinct_hits=1 COMPLETE
+RESULT k=119 N=119 d=119
+K k=120 candidates=983847584 good=120 distinct_hits=1 COMPLETE
+RESULT k=120 N=120 d=120
+K k=121 candidates=976116870 good=121 distinct_hits=1 COMPLETE
+RESULT k=121 N=121 d=121
+K k=122 candidates=881274720 good=122 distinct_hits=1 COMPLETE
+RESULT k=122 N=122 d=122
+K k=123 candidates=775822936 good=123 distinct_hits=1 COMPLETE
+RESULT k=123 N=123 d=123
+K k=124 candidates=943110444 good=124 distinct_hits=1 COMPLETE
+RESULT k=124 N=124 d=124
+K k=125 candidates=1124262712 good=125 distinct_hits=1 COMPLETE
+RESULT k=125 N=125 d=125
+K k=126 candidates=1897419160 good=252 distinct_hits=3 COMPLETE
+RESULT k=126 N=126 d=126
+RESULT k=126 N=127 d=125
+RESULT k=126 N=36859713316079485808433663 d=1
+K k=127 candidates=1144051348 good=127 distinct_hits=1 COMPLETE
+RESULT k=127 N=127 d=127
+K k=128 candidates=2339498480 good=128 distinct_hits=1 COMPLETE
+RESULT k=128 N=128 d=128
+K k=129 candidates=2631618872 good=130 distinct_hits=2 COMPLETE
+RESULT k=129 N=129 d=129
+RESULT k=129 N=3180883073384828665489 d=1
+K k=130 candidates=3280396816 good=259 distinct_hits=2 COMPLETE
+RESULT k=130 N=130 d=130
+RESULT k=130 N=131 d=129
+K k=131 candidates=2482628388 good=131 distinct_hits=1 COMPLETE
+RESULT k=131 N=131 d=131
+K k=132 candidates=2992329352 good=132 distinct_hits=1 COMPLETE
+RESULT k=132 N=132 d=132
+K k=133 candidates=4146744168 good=133 distinct_hits=1 COMPLETE
+RESULT k=133 N=133 d=133
+K k=134 candidates=3690942376 good=134 distinct_hits=1 COMPLETE
+RESULT k=134 N=134 d=134
+K k=135 candidates=5348875728 good=135 distinct_hits=1 COMPLETE
+RESULT k=135 N=135 d=135
+K k=136 candidates=7170780304 good=272 distinct_hits=3 COMPLETE
+RESULT k=136 N=136 d=136
+RESULT k=136 N=137 d=135
+RESULT k=136 N=11665201258379042011335164 d=1
+K k=137 candidates=5531768420 good=137 distinct_hits=1 COMPLETE
+RESULT k=137 N=137 d=137
+K k=138 candidates=6899047344 good=275 distinct_hits=2 COMPLETE
+RESULT k=138 N=138 d=138
+RESULT k=138 N=139 d=137
+K k=139 candidates=5096946628 good=139 distinct_hits=1 COMPLETE
+RESULT k=139 N=139 d=139
+K k=140 candidates=7855849416 good=140 distinct_hits=1 COMPLETE
+RESULT k=140 N=140 d=140
+K k=141 candidates=8066444136 good=141 distinct_hits=1 COMPLETE
+RESULT k=141 N=141 d=141
+K k=142 candidates=7272962472 good=142 distinct_hits=1 COMPLETE
+RESULT k=142 N=142 d=142
+K k=143 candidates=7522644200 good=143 distinct_hits=1 COMPLETE
+RESULT k=143 N=143 d=143
+K k=144 candidates=12261068390 good=144 distinct_hits=1 COMPLETE
+RESULT k=144 N=144 d=144
+K k=145 candidates=13265339904 good=145 distinct_hits=1 COMPLETE
+RESULT k=145 N=145 d=145
+K k=146 candidates=11714943384 good=146 distinct_hits=1 COMPLETE
+RESULT k=146 N=146 d=146
+K k=147 candidates=17967972780 good=147 distinct_hits=1 COMPLETE
+RESULT k=147 N=147 d=147
+K k=148 candidates=19780378596 good=297 distinct_hits=4 COMPLETE
+RESULT k=148 N=148 d=148
+RESULT k=148 N=149 d=147
+RESULT k=148 N=8784118930086899149724 d=1
+RESULT k=148 N=192726492089012046660816823 d=1
+K k=149 candidates=14255496044 good=149 distinct_hits=1 COMPLETE
+RESULT k=149 N=149 d=149
+K k=150 candidates=19729118504 good=299 distinct_hits=2 COMPLETE
+RESULT k=150 N=150 d=150
+RESULT k=150 N=151 d=149
+K k=151 candidates=13998274004 good=151 distinct_hits=1 COMPLETE
+RESULT k=151 N=151 d=151
+K k=152 candidates=18906545200 good=152 distinct_hits=1 COMPLETE
+RESULT k=152 N=152 d=152
+K k=153 candidates=31375755516 good=153 distinct_hits=1 COMPLETE
+RESULT k=153 N=153 d=153
+K k=154 candidates=33051141040 good=154 distinct_hits=1 COMPLETE
+RESULT k=154 N=154 d=154
+K k=155 candidates=31976446856 good=155 distinct_hits=1 COMPLETE
+RESULT k=155 N=155 d=155
+K k=156 candidates=55264748664 good=311 distinct_hits=2 COMPLETE
+RESULT k=156 N=156 d=156
+RESULT k=156 N=157 d=155
+K k=157 candidates=37800209204 good=157 distinct_hits=1 COMPLETE
+RESULT k=157 N=157 d=157
+K k=158 candidates=32838870328 good=158 distinct_hits=1 COMPLETE
+RESULT k=158 N=158 d=158
+K k=159 candidates=35800940552 good=159 distinct_hits=1 COMPLETE
+RESULT k=159 N=159 d=159
+K k=160 candidates=48835908344 good=160 distinct_hits=1 COMPLETE
+RESULT k=160 N=160 d=160

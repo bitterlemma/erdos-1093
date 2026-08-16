@@ -1,0 +1,20 @@
+independent rows : 377
+cert/ rows       : 377
+
+FOUND BY INDEPENDENT RUN, ABSENT FROM cert/  (false negatives of the original): 0
+
+IN cert/, NOT FOUND BY INDEPENDENT RUN: 0
+
+per-k (candidates, good, distinct hits): 159 values of k compared, 0 mismatches
+total candidates independent = 545739622258
+total candidates cert/       = 545739622258
+
+six headline records:
+   PRESENT  k=106  N=275204387105968945551700859
+   PRESENT  k=126  N=36859713316079485808433663
+   PRESENT  k=129  N=3180883073384828665489
+   PRESENT  k=136  N=11665201258379042011335164
+   PRESENT  k=148  N=8784118930086899149724
+   PRESENT  k=148  N=192726492089012046660816823
+
+EXACT SET COMPARISON: IDENTICAL

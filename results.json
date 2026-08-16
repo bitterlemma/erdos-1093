@@ -1,0 +1,1001 @@
+{
+  "complete_range_kmax": 160,
+  "incomplete_k": [],
+  "candidates_enumerated": 545739622258,
+  "reproduction_k_le_101": {
+    "published": 176,
+    "reproduced": 176,
+    "missing": [],
+    "extra": [],
+    "deficiency_mismatch": []
+  },
+  "new_entries": [
+    {
+      "k": 106,
+      "N": "275204387105968945551700859",
+      "deficiency": 1
+    },
+    {
+      "k": 126,
+      "N": "36859713316079485808433663",
+      "deficiency": 1
+    },
+    {
+      "k": 129,
+      "N": "3180883073384828665489",
+      "deficiency": 1
+    },
+    {
+      "k": 136,
+      "N": "11665201258379042011335164",
+      "deficiency": 1
+    },
+    {
+      "k": 148,
+      "N": "8784118930086899149724",
+      "deficiency": 1
+    },
+    {
+      "k": 148,
+      "N": "192726492089012046660816823",
+      "deficiency": 1
+    }
+  ],
+  "new_entries_with_deficiency_gt_1": [],
+  "per_k": {
+    "2": {
+      "candidates": 4,
+      "good": 3,
+      "overflow": 0,
+      "complete": true
+    },
+    "3": {
+      "candidates": 8,
+      "good": 4,
+      "overflow": 0,
+      "complete": true
+    },
+    "4": {
+      "candidates": 18,
+      "good": 11,
+      "overflow": 0,
+      "complete": true
+    },
+    "5": {
+      "candidates": 24,
+      "good": 6,
+      "overflow": 0,
+      "complete": true
+    },
+    "6": {
+      "candidates": 48,
+      "good": 12,
+      "overflow": 0,
+      "complete": true
+    },
+    "7": {
+      "candidates": 48,
+      "good": 8,
+      "overflow": 0,
+      "complete": true
+    },
+    "8": {
+      "candidates": 88,
+      "good": 12,
+      "overflow": 0,
+      "complete": true
+    },
+    "9": {
+      "candidates": 138,
+      "good": 11,
+      "overflow": 0,
+      "complete": true
+    },
+    "10": {
+      "candidates": 216,
+      "good": 36,
+      "overflow": 0,
+      "complete": true
+    },
+    "11": {
+      "candidates": 208,
+      "good": 16,
+      "overflow": 0,
+      "complete": true
+    },
+    "12": {
+      "candidates": 348,
+      "good": 30,
+      "overflow": 0,
+      "complete": true
+    },
+    "13": {
+      "candidates": 300,
+      "good": 13,
+      "overflow": 0,
+      "complete": true
+    },
+    "14": {
+      "candidates": 408,
+      "good": 17,
+      "overflow": 0,
+      "complete": true
+    },
+    "15": {
+      "candidates": 552,
+      "good": 21,
+      "overflow": 0,
+      "complete": true
+    },
+    "16": {
+      "candidates": 930,
+      "good": 47,
+      "overflow": 0,
+      "complete": true
+    },
+    "17": {
+      "candidates": 808,
+      "good": 18,
+      "overflow": 0,
+      "complete": true
+    },
+    "18": {
+      "candidates": 1368,
+      "good": 39,
+      "overflow": 0,
+      "complete": true
+    },
+    "19": {
+      "candidates": 1188,
+      "good": 20,
+      "overflow": 0,
+      "complete": true
+    },
+    "20": {
+      "candidates": 1884,
+      "good": 20,
+      "overflow": 0,
+      "complete": true
+    },
+    "21": {
+      "candidates": 2552,
+      "good": 21,
+      "overflow": 0,
+      "complete": true
+    },
+    "22": {
+      "candidates": 2888,
+      "good": 43,
+      "overflow": 0,
+      "complete": true
+    },
+    "23": {
+      "candidates": 2132,
+      "good": 24,
+      "overflow": 0,
+      "complete": true
+    },
+    "24": {
+      "candidates": 3920,
+      "good": 24,
+      "overflow": 0,
+      "complete": true
+    },
+    "25": {
+      "candidates": 4446,
+      "good": 28,
+      "overflow": 0,
+      "complete": true
+    },
+    "26": {
+      "candidates": 4848,
+      "good": 28,
+      "overflow": 0,
+      "complete": true
+    },
+    "27": {
+      "candidates": 7000,
+      "good": 36,
+      "overflow": 0,
+      "complete": true
+    },
+    "28": {
+      "candidates": 12276,
+      "good": 89,
+      "overflow": 0,
+      "complete": true
+    },
+    "29": {
+      "candidates": 9916,
+      "good": 29,
+      "overflow": 0,
+      "complete": true
+    },
+    "30": {
+      "candidates": 12880,
+      "good": 67,
+      "overflow": 0,
+      "complete": true
+    },
+    "31": {
+      "candidates": 9284,
+      "good": 31,
+      "overflow": 0,
+      "complete": true
+    },
+    "32": {
+      "candidates": 17604,
+      "good": 34,
+      "overflow": 0,
+      "complete": true
+    },
+    "33": {
+      "candidates": 22984,
+      "good": 36,
+      "overflow": 0,
+      "complete": true
+    },
+    "34": {
+      "candidates": 25192,
+      "good": 36,
+      "overflow": 0,
+      "complete": true
+    },
+    "35": {
+      "candidates": 33320,
+      "good": 37,
+      "overflow": 0,
+      "complete": true
+    },
+    "36": {
+      "candidates": 47114,
+      "good": 85,
+      "overflow": 0,
+      "complete": true
+    },
+    "37": {
+      "candidates": 38984,
+      "good": 37,
+      "overflow": 0,
+      "complete": true
+    },
+    "38": {
+      "candidates": 42656,
+      "good": 39,
+      "overflow": 0,
+      "complete": true
+    },
+    "39": {
+      "candidates": 48536,
+      "good": 44,
+      "overflow": 0,
+      "complete": true
+    },
+    "40": {
+      "candidates": 70864,
+      "good": 88,
+      "overflow": 0,
+      "complete": true
+    },
+    "41": {
+      "candidates": 54788,
+      "good": 42,
+      "overflow": 0,
+      "complete": true
+    },
+    "42": {
+      "candidates": 86448,
+      "good": 85,
+      "overflow": 0,
+      "complete": true
+    },
+    "43": {
+      "candidates": 63300,
+      "good": 43,
+      "overflow": 0,
+      "complete": true
+    },
+    "44": {
+      "candidates": 83044,
+      "good": 44,
+      "overflow": 0,
+      "complete": true
+    },
+    "45": {
+      "candidates": 124948,
+      "good": 45,
+      "overflow": 0,
+      "complete": true
+    },
+    "46": {
+      "candidates": 123272,
+      "good": 92,
+      "overflow": 0,
+      "complete": true
+    },
+    "47": {
+      "candidates": 81924,
+      "good": 47,
+      "overflow": 0,
+      "complete": true
+    },
+    "48": {
+      "candidates": 138044,
+      "good": 49,
+      "overflow": 0,
+      "complete": true
+    },
+    "49": {
+      "candidates": 148794,
+      "good": 49,
+      "overflow": 0,
+      "complete": true
+    },
+    "50": {
+      "candidates": 208344,
+      "good": 50,
+      "overflow": 0,
+      "complete": true
+    },
+    "51": {
+      "candidates": 266216,
+      "good": 51,
+      "overflow": 0,
+      "complete": true
+    },
+    "52": {
+      "candidates": 338356,
+      "good": 108,
+      "overflow": 0,
+      "complete": true
+    },
+    "53": {
+      "candidates": 235196,
+      "good": 53,
+      "overflow": 0,
+      "complete": true
+    },
+    "54": {
+      "candidates": 437584,
+      "good": 54,
+      "overflow": 0,
+      "complete": true
+    },
+    "55": {
+      "candidates": 515592,
+      "good": 55,
+      "overflow": 0,
+      "complete": true
+    },
+    "56": {
+      "candidates": 740176,
+      "good": 56,
+      "overflow": 0,
+      "complete": true
+    },
+    "57": {
+      "candidates": 786632,
+      "good": 60,
+      "overflow": 0,
+      "complete": true
+    },
+    "58": {
+      "candidates": 810408,
+      "good": 126,
+      "overflow": 0,
+      "complete": true
+    },
+    "59": {
+      "candidates": 562868,
+      "good": 60,
+      "overflow": 0,
+      "complete": true
+    },
+    "60": {
+      "candidates": 1043944,
+      "good": 119,
+      "overflow": 0,
+      "complete": true
+    },
+    "61": {
+      "candidates": 701652,
+      "good": 61,
+      "overflow": 0,
+      "complete": true
+    },
+    "62": {
+      "candidates": 695384,
+      "good": 62,
+      "overflow": 0,
+      "complete": true
+    },
+    "63": {
+      "candidates": 724300,
+      "good": 63,
+      "overflow": 0,
+      "complete": true
+    },
+    "64": {
+      "candidates": 1383018,
+      "good": 64,
+      "overflow": 0,
+      "complete": true
+    },
+    "65": {
+      "candidates": 1933792,
+      "good": 68,
+      "overflow": 0,
+      "complete": true
+    },
+    "66": {
+      "candidates": 2759888,
+      "good": 133,
+      "overflow": 0,
+      "complete": true
+    },
+    "67": {
+      "candidates": 2101508,
+      "good": 67,
+      "overflow": 0,
+      "complete": true
+    },
+    "68": {
+      "candidates": 2406468,
+      "good": 68,
+      "overflow": 0,
+      "complete": true
+    },
+    "69": {
+      "candidates": 2840888,
+      "good": 69,
+      "overflow": 0,
+      "complete": true
+    },
+    "70": {
+      "candidates": 3769808,
+      "good": 143,
+      "overflow": 0,
+      "complete": true
+    },
+    "71": {
+      "candidates": 2579620,
+      "good": 71,
+      "overflow": 0,
+      "complete": true
+    },
+    "72": {
+      "candidates": 4418952,
+      "good": 143,
+      "overflow": 0,
+      "complete": true
+    },
+    "73": {
+      "candidates": 3255548,
+      "good": 73,
+      "overflow": 0,
+      "complete": true
+    },
+    "74": {
+      "candidates": 2907832,
+      "good": 74,
+      "overflow": 0,
+      "complete": true
+    },
+    "75": {
+      "candidates": 4727820,
+      "good": 75,
+      "overflow": 0,
+      "complete": true
+    },
+    "76": {
+      "candidates": 5549620,
+      "good": 76,
+      "overflow": 0,
+      "complete": true
+    },
+    "77": {
+      "candidates": 6312408,
+      "good": 77,
+      "overflow": 0,
+      "complete": true
+    },
+    "78": {
+      "candidates": 9921616,
+      "good": 156,
+      "overflow": 0,
+      "complete": true
+    },
+    "79": {
+      "candidates": 6579876,
+      "good": 79,
+      "overflow": 0,
+      "complete": true
+    },
+    "80": {
+      "candidates": 8790684,
+      "good": 80,
+      "overflow": 0,
+      "complete": true
+    },
+    "81": {
+      "candidates": 14395870,
+      "good": 81,
+      "overflow": 0,
+      "complete": true
+    },
+    "82": {
+      "candidates": 14273016,
+      "good": 163,
+      "overflow": 0,
+      "complete": true
+    },
+    "83": {
+      "candidates": 11199356,
+      "good": 83,
+      "overflow": 0,
+      "complete": true
+    },
+    "84": {
+      "candidates": 15369368,
+      "good": 84,
+      "overflow": 0,
+      "complete": true
+    },
+    "85": {
+      "candidates": 19279784,
+      "good": 85,
+      "overflow": 0,
+      "complete": true
+    },
+    "86": {
+      "candidates": 18790952,
+      "good": 86,
+      "overflow": 0,
+      "complete": true
+    },
+    "87": {
+      "candidates": 18066920,
+      "good": 87,
+      "overflow": 0,
+      "complete": true
+    },
+    "88": {
+      "candidates": 27782864,
+      "good": 175,
+      "overflow": 0,
+      "complete": true
+    },
+    "89": {
+      "candidates": 20422660,
+      "good": 89,
+      "overflow": 0,
+      "complete": true
+    },
+    "90": {
+      "candidates": 29067592,
+      "good": 90,
+      "overflow": 0,
+      "complete": true
+    },
+    "91": {
+      "candidates": 38264392,
+      "good": 91,
+      "overflow": 0,
+      "complete": true
+    },
+    "92": {
+      "candidates": 46894300,
+      "good": 92,
+      "overflow": 0,
+      "complete": true
+    },
+    "93": {
+      "candidates": 43287416,
+      "good": 93,
+      "overflow": 0,
+      "complete": true
+    },
+    "94": {
+      "candidates": 39685960,
+      "good": 94,
+      "overflow": 0,
+      "complete": true
+    },
+    "95": {
+      "candidates": 47552552,
+      "good": 96,
+      "overflow": 0,
+      "complete": true
+    },
+    "96": {
+      "candidates": 74957752,
+      "good": 193,
+      "overflow": 0,
+      "complete": true
+    },
+    "97": {
+      "candidates": 53477268,
+      "good": 97,
+      "overflow": 0,
+      "complete": true
+    },
+    "98": {
+      "candidates": 69515508,
+      "good": 98,
+      "overflow": 0,
+      "complete": true
+    },
+    "99": {
+      "candidates": 91738220,
+      "good": 99,
+      "overflow": 0,
+      "complete": true
+    },
+    "100": {
+      "candidates": 154115874,
+      "good": 200,
+      "overflow": 0,
+      "complete": true
+    },
+    "101": {
+      "candidates": 116593544,
+      "good": 101,
+      "overflow": 0,
+      "complete": true
+    },
+    "102": {
+      "candidates": 153063120,
+      "good": 203,
+      "overflow": 0,
+      "complete": true
+    },
+    "103": {
+      "candidates": 110855796,
+      "good": 103,
+      "overflow": 0,
+      "complete": true
+    },
+    "104": {
+      "candidates": 164797616,
+      "good": 104,
+      "overflow": 0,
+      "complete": true
+    },
+    "105": {
+      "candidates": 217832784,
+      "good": 105,
+      "overflow": 0,
+      "complete": true
+    },
+    "106": {
+      "candidates": 196988744,
+      "good": 212,
+      "overflow": 0,
+      "complete": true
+    },
+    "107": {
+      "candidates": 136091220,
+      "good": 107,
+      "overflow": 0,
+      "complete": true
+    },
+    "108": {
+      "candidates": 202401832,
+      "good": 215,
+      "overflow": 0,
+      "complete": true
+    },
+    "109": {
+      "candidates": 143889540,
+      "good": 109,
+      "overflow": 0,
+      "complete": true
+    },
+    "110": {
+      "candidates": 227541904,
+      "good": 110,
+      "overflow": 0,
+      "complete": true
+    },
+    "111": {
+      "candidates": 197270280,
+      "good": 111,
+      "overflow": 0,
+      "complete": true
+    },
+    "112": {
+      "candidates": 334575716,
+      "good": 223,
+      "overflow": 0,
+      "complete": true
+    },
+    "113": {
+      "candidates": 237083116,
+      "good": 113,
+      "overflow": 0,
+      "complete": true
+    },
+    "114": {
+      "candidates": 289638928,
+      "good": 114,
+      "overflow": 0,
+      "complete": true
+    },
+    "115": {
+      "candidates": 350553800,
+      "good": 115,
+      "overflow": 0,
+      "complete": true
+    },
+    "116": {
+      "candidates": 412945724,
+      "good": 116,
+      "overflow": 0,
+      "complete": true
+    },
+    "117": {
+      "candidates": 497974868,
+      "good": 117,
+      "overflow": 0,
+      "complete": true
+    },
+    "118": {
+      "candidates": 450090312,
+      "good": 118,
+      "overflow": 0,
+      "complete": true
+    },
+    "119": {
+      "candidates": 491117064,
+      "good": 119,
+      "overflow": 0,
+      "complete": true
+    },
+    "120": {
+      "candidates": 983847584,
+      "good": 120,
+      "overflow": 0,
+      "complete": true
+    },
+    "121": {
+      "candidates": 976116870,
+      "good": 121,
+      "overflow": 0,
+      "complete": true
+    },
+    "122": {
+      "candidates": 881274720,
+      "good": 122,
+      "overflow": 0,
+      "complete": true
+    },
+    "123": {
+      "candidates": 775822936,
+      "good": 123,
+      "overflow": 0,
+      "complete": true
+    },
+    "124": {
+      "candidates": 943110444,
+      "good": 124,
+      "overflow": 0,
+      "complete": true
+    },
+    "125": {
+      "candidates": 1124262712,
+      "good": 125,
+      "overflow": 0,
+      "complete": true
+    },
+    "126": {
+      "candidates": 1897419160,
+      "good": 252,
+      "overflow": 0,
+      "complete": true
+    },
+    "127": {
+      "candidates": 1144051348,
+      "good": 127,
+      "overflow": 0,
+      "complete": true
+    },
+    "128": {
+      "candidates": 2339498480,
+      "good": 128,
+      "overflow": 0,
+      "complete": true
+    },
+    "129": {
+      "candidates": 2631618872,
+      "good": 130,
+      "overflow": 0,
+      "complete": true
+    },
+    "130": {
+      "candidates": 3280396816,
+      "good": 259,
+      "overflow": 0,
+      "complete": true
+    },
+    "131": {
+      "candidates": 2482628388,
+      "good": 131,
+      "overflow": 0,
+      "complete": true
+    },
+    "132": {
+      "candidates": 2992329352,
+      "good": 132,
+      "overflow": 0,
+      "complete": true
+    },
+    "133": {
+      "candidates": 4146744168,
+      "good": 133,
+      "overflow": 0,
+      "complete": true
+    },
+    "134": {
+      "candidates": 3690942376,
+      "good": 134,
+      "overflow": 0,
+      "complete": true
+    },
+    "135": {
+      "candidates": 5348875728,
+      "good": 135,
+      "overflow": 0,
+      "complete": true
+    },
+    "136": {
+      "candidates": 7170780304,
+      "good": 272,
+      "overflow": 0,
+      "complete": true
+    },
+    "137": {
+      "candidates": 5531768420,
+      "good": 137,
+      "overflow": 0,
+      "complete": true
+    },
+    "138": {
+      "candidates": 6899047344,
+      "good": 275,
+      "overflow": 0,
+      "complete": true
+    },
+    "139": {
+      "candidates": 5096946628,
+      "good": 139,
+      "overflow": 0,
+      "complete": true
+    },
+    "140": {
+      "candidates": 7855849416,
+      "good": 140,
+      "overflow": 0,
+      "complete": true
+    },
+    "141": {
+      "candidates": 8066444136,
+      "good": 141,
+      "overflow": 0,
+      "complete": true
+    },
+    "142": {
+      "candidates": 7272962472,
+      "good": 142,
+      "overflow": 0,
+      "complete": true
+    },
+    "143": {
+      "candidates": 7522644200,
+      "good": 143,
+      "overflow": 0,
+      "complete": true
+    },
+    "144": {
+      "candidates": 12261068390,
+      "good": 144,
+      "overflow": 0,
+      "complete": true
+    },
+    "145": {
+      "candidates": 13265339904,
+      "good": 145,
+      "overflow": 0,
+      "complete": true
+    },
+    "146": {
+      "candidates": 11714943384,
+      "good": 146,
+      "overflow": 0,
+      "complete": true
+    },
+    "147": {
+      "candidates": 17967972780,
+      "good": 147,
+      "overflow": 0,
+      "complete": true
+    },
+    "148": {
+      "candidates": 19780378596,
+      "good": 297,
+      "overflow": 0,
+      "complete": true
+    },
+    "149": {
+      "candidates": 14255496044,
+      "good": 149,
+      "overflow": 0,
+      "complete": true
+    },
+    "150": {
+      "candidates": 19729118504,
+      "good": 299,
+      "overflow": 0,
+      "complete": true
+    },
+    "151": {
+      "candidates": 13998274004,
+      "good": 151,
+      "overflow": 0,
+      "complete": true
+    },
+    "152": {
+      "candidates": 18906545200,
+      "good": 152,
+      "overflow": 0,
+      "complete": true
+    },
+    "153": {
+      "candidates": 31375755516,
+      "good": 153,
+      "overflow": 0,
+      "complete": true
+    },
+    "154": {
+      "candidates": 33051141040,
+      "good": 154,
+      "overflow": 0,
+      "complete": true
+    },
+    "155": {
+      "candidates": 31976446856,
+      "good": 155,
+      "overflow": 0,
+      "complete": true
+    },
+    "156": {
+      "candidates": 55264748664,
+      "good": 311,
+      "overflow": 0,
+      "complete": true
+    },
+    "157": {
+      "candidates": 37800209204,
+      "good": 157,
+      "overflow": 0,
+      "complete": true
+    },
+    "158": {
+      "candidates": 32838870328,
+      "good": 158,
+      "overflow": 0,
+      "complete": true
+    },
+    "159": {
+      "candidates": 35800940552,
+      "good": 159,
+      "overflow": 0,
+      "complete": true
+    },
+    "160": {
+      "candidates": 48835908344,
+      "good": 160,
+      "overflow": 0,
+      "complete": true
+    }
+  }
+}

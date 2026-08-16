@@ -1,0 +1,581 @@
+PROV mode=all-n src_sha256=65230e11350043044683e3b52b42e1dba6b76d19bdbbded8f57a114fb38a6939 exe_sha256=6abadbfe2120917cd198f791006dfb519f2cd9da6891c1be9007f5d6cc5bd9cb arch=arm64 kmin=2 kmax=125 argv=./enumerate256_cert 2 125 --all-n
+PROVCC Apple LLVM 17.0.0 (clang-1700.6.4.2)
+PROVBUILD cc -O3 -DSRC_SHA256=<sha256 of enumerate256_cert.c> -DBUILD_CMD=<this line> -o enumerate256_cert enumerate256_cert.c  [build_cert.sh]
+k=2 candidates=4 good=3 posdef_hits=2 overflow=0 COMPLETE
+CERT k=2 ndiv=4 sigma=6 maxdiv=2 nposdef=3 nhits=2 maxhits=100000
+  RESULT k=2 N=2 d=2
+  RESULT k=2 N=3 d=1
+k=3 candidates=8 good=4 posdef_hits=2 overflow=0 COMPLETE
+CERT k=3 ndiv=8 sigma=20 maxdiv=6 nposdef=4 nhits=2 maxhits=100000
+  RESULT k=3 N=3 d=3
+  RESULT k=3 N=7 d=1
+k=4 candidates=18 good=11 posdef_hits=5 overflow=0 COMPLETE
+CERT k=4 ndiv=18 sigma=70 maxdiv=12 nposdef=11 nhits=5 maxhits=100000
+  RESULT k=4 N=4 d=4
+  RESULT k=4 N=5 d=3
+  RESULT k=4 N=7 d=2
+  RESULT k=4 N=13 d=1
+  RESULT k=4 N=14 d=1
+k=5 candidates=24 good=6 posdef_hits=2 overflow=0 COMPLETE
+CERT k=5 ndiv=24 sigma=168 maxdiv=30 nposdef=6 nhits=2 maxhits=100000
+  RESULT k=5 N=5 d=5
+  RESULT k=5 N=23 d=1
+k=6 candidates=48 good=12 posdef_hits=3 overflow=0 COMPLETE
+CERT k=6 ndiv=48 sigma=504 maxdiv=60 nposdef=12 nhits=3 maxhits=100000
+  RESULT k=6 N=6 d=6
+  RESULT k=6 N=7 d=5
+  RESULT k=6 N=62 d=1
+k=7 candidates=48 good=8 posdef_hits=2 overflow=0 COMPLETE
+CERT k=7 ndiv=48 sigma=928 maxdiv=140 nposdef=8 nhits=2 maxhits=100000
+  RESULT k=7 N=7 d=7
+  RESULT k=7 N=143 d=1
+k=8 candidates=88 good=12 posdef_hits=4 overflow=0 COMPLETE
+CERT k=8 ndiv=88 sigma=2670 maxdiv=280 nposdef=12 nhits=4 maxhits=100000
+  RESULT k=8 N=8 d=8
+  RESULT k=8 N=44 d=2
+  RESULT k=8 N=89 d=1
+  RESULT k=8 N=143 d=1
+k=9 candidates=138 good=11 posdef_hits=3 overflow=0 COMPLETE
+CERT k=9 ndiv=138 sigma=6864 maxdiv=630 nposdef=11 nhits=3 maxhits=100000
+  RESULT k=9 N=9 d=9
+  RESULT k=9 N=319 d=1
+  RESULT k=9 N=509 d=1
+k=10 candidates=216 good=36 posdef_hits=14 overflow=0 COMPLETE
+CERT k=10 ndiv=216 sigma=17340 maxdiv=1260 nposdef=36 nhits=14 maxhits=100000
+  RESULT k=10 N=10 d=10
+  RESULT k=10 N=11 d=9
+  RESULT k=10 N=46 d=3
+  RESULT k=10 N=47 d=3
+  RESULT k=10 N=74 d=2
+  RESULT k=10 N=94 d=1
+  RESULT k=10 N=95 d=1
+  RESULT k=10 N=122 d=1
+  RESULT k=10 N=187 d=1
+  RESULT k=10 N=286 d=1
+  RESULT k=10 N=319 d=1
+  RESULT k=10 N=362 d=1
+  RESULT k=10 N=367 d=1
+  RESULT k=10 N=635 d=1
+k=11 candidates=208 good=16 posdef_hits=3 overflow=0 COMPLETE
+CERT k=11 ndiv=208 sigma=33528 maxdiv=2772 nposdef=16 nhits=3 maxhits=100000
+  RESULT k=11 N=11 d=11
+  RESULT k=11 N=47 d=4
+  RESULT k=11 N=1391 d=1
+k=12 candidates=348 good=30 posdef_hits=8 overflow=0 COMPLETE
+CERT k=12 ndiv=348 sigma=83384 maxdiv=5544 nposdef=30 nhits=8 maxhits=100000
+  RESULT k=12 N=12 d=12
+  RESULT k=12 N=13 d=11
+  RESULT k=12 N=174 d=2
+  RESULT k=12 N=188 d=1
+  RESULT k=12 N=237 d=1
+  RESULT k=12 N=797 d=1
+  RESULT k=12 N=3967 d=1
+  RESULT k=12 N=5549 d=1
+k=13 candidates=300 good=13 posdef_hits=1 overflow=0 COMPLETE
+CERT k=13 ndiv=300 sigma=148316 maxdiv=12012 nposdef=13 nhits=1 maxhits=100000
+  RESULT k=13 N=13 d=13
+k=14 candidates=408 good=17 posdef_hits=3 overflow=0 COMPLETE
+CERT k=14 ndiv=408 sigma=340304 maxdiv=24024 nposdef=17 nhits=3 maxhits=100000
+  RESULT k=14 N=14 d=14
+  RESULT k=14 N=239 d=2
+  RESULT k=14 N=719 d=1
+k=15 candidates=552 good=21 posdef_hits=7 overflow=0 COMPLETE
+CERT k=15 ndiv=552 sigma=708480 maxdiv=51480 nposdef=21 nhits=7 maxhits=100000
+  RESULT k=15 N=15 d=15
+  RESULT k=15 N=719 d=1
+  RESULT k=15 N=799 d=1
+  RESULT k=15 N=2319 d=1
+  RESULT k=15 N=3967 d=1
+  RESULT k=15 N=5471 d=1
+  RESULT k=15 N=10015 d=1
+k=16 candidates=930 good=47 posdef_hits=16 overflow=0 COMPLETE
+CERT k=16 ndiv=930 sigma=1867502 maxdiv=102960 nposdef=47 nhits=16 maxhits=100000
+  RESULT k=16 N=16 d=16
+  RESULT k=16 N=17 d=15
+  RESULT k=16 N=241 d=3
+  RESULT k=16 N=566 d=1
+  RESULT k=16 N=1241 d=1
+  RESULT k=16 N=1591 d=1
+  RESULT k=16 N=1592 d=1
+  RESULT k=16 N=2293 d=1
+  RESULT k=16 N=2294 d=1
+  RESULT k=16 N=8017 d=1
+  RESULT k=16 N=8018 d=1
+  RESULT k=16 N=11447 d=1
+  RESULT k=16 N=20599 d=1
+  RESULT k=16 N=25748 d=1
+  RESULT k=16 N=102967 d=1
+  RESULT k=16 N=102968 d=1
+k=17 candidates=808 good=18 posdef_hits=2 overflow=0 COMPLETE
+CERT k=17 ndiv=808 sigma=3295296 maxdiv=218790 nposdef=18 nhits=2 maxhits=100000
+  RESULT k=17 N=17 d=17
+  RESULT k=17 N=74267 d=1
+k=18 candidates=1368 good=39 posdef_hits=6 overflow=0 COMPLETE
+CERT k=18 ndiv=1368 sigma=8590686 maxdiv=437580 nposdef=39 nhits=6 maxhits=100000
+  RESULT k=18 N=18 d=18
+  RESULT k=18 N=19 d=17
+  RESULT k=18 N=5718 d=1
+  RESULT k=18 N=20599 d=1
+  RESULT k=18 N=36474 d=1
+  RESULT k=18 N=350074 d=1
+k=19 candidates=1188 good=20 posdef_hits=2 overflow=0 COMPLETE
+CERT k=19 ndiv=1188 sigma=15194320 maxdiv=923780 nposdef=20 nhits=2 maxhits=100000
+  RESULT k=19 N=19 d=19
+  RESULT k=19 N=2099 d=1
+k=20 candidates=1884 good=20 posdef_hits=1 overflow=0 COMPLETE
+CERT k=20 ndiv=1884 sigma=36886164 maxdiv=1847560 nposdef=20 nhits=1 maxhits=100000
+  RESULT k=20 N=20 d=20
+k=21 candidates=2552 good=21 posdef_hits=1 overflow=0 COMPLETE
+CERT k=21 ndiv=2552 sigma=85085632 maxdiv=3879876 nposdef=21 nhits=1 maxhits=100000
+  RESULT k=21 N=21 d=21
+k=22 candidates=2888 good=43 posdef_hits=2 overflow=0 COMPLETE
+CERT k=22 ndiv=2888 sigma=169695432 maxdiv=7759752 nposdef=43 nhits=2 maxhits=100000
+  RESULT k=22 N=22 d=22
+  RESULT k=22 N=23 d=21
+k=23 candidates=2132 good=24 posdef_hits=2 overflow=0 COMPLETE
+CERT k=23 ndiv=2132 sigma=282638064 maxdiv=16224936 nposdef=24 nhits=2 maxhits=100000
+  RESULT k=23 N=23 d=23
+  RESULT k=23 N=35423 d=1
+k=24 candidates=3920 good=24 posdef_hits=1 overflow=0 COMPLETE
+CERT k=24 ndiv=3920 sigma=749436600 maxdiv=32449872 nposdef=24 nhits=1 maxhits=100000
+  RESULT k=24 N=24 d=24
+k=25 candidates=4446 good=28 posdef_hits=2 overflow=0 COMPLETE
+CERT k=25 ndiv=4446 sigma=1510145222 maxdiv=67603900 nposdef=28 nhits=2 maxhits=100000
+  RESULT k=25 N=25 d=25
+  RESULT k=25 N=2105 d=3
+k=26 candidates=4848 good=28 posdef_hits=3 overflow=0 COMPLETE
+CERT k=26 ndiv=4848 sigma=2952766992 maxdiv=135207800 nposdef=28 nhits=3 maxhits=100000
+  RESULT k=26 N=26 d=26
+  RESULT k=26 N=76922 d=1
+  RESULT k=26 N=177659 d=1
+k=27 candidates=7000 good=36 posdef_hits=7 overflow=0 COMPLETE
+CERT k=27 ndiv=7000 sigma=6895106160 maxdiv=280816200 nposdef=36 nhits=7 maxhits=100000
+  RESULT k=27 N=27 d=27
+  RESULT k=27 N=1119 d=3
+  RESULT k=27 N=2239 d=1
+  RESULT k=27 N=5179 d=2
+  RESULT k=27 N=49279 d=1
+  RESULT k=27 N=3834683 d=1
+  RESULT k=27 N=70204063 d=1
+k=28 candidates=12276 good=89 posdef_hits=26 overflow=0 COMPLETE
+CERT k=28 ndiv=12276 sigma=17424488016 maxdiv=561632400 nposdef=89 nhits=26 maxhits=100000
+  RESULT k=28 N=28 d=28
+  RESULT k=28 N=29 d=27
+  RESULT k=28 N=284 d=9
+  RESULT k=28 N=2239 d=1
+  RESULT k=28 N=8413 d=2
+  RESULT k=28 N=8414 d=2
+  RESULT k=28 N=20479 d=1
+  RESULT k=28 N=22813 d=1
+  RESULT k=28 N=49279 d=1
+  RESULT k=28 N=150718 d=1
+  RESULT k=28 N=153404 d=1
+  RESULT k=28 N=218974 d=1
+  RESULT k=28 N=225244 d=1
+  RESULT k=28 N=281533 d=1
+  RESULT k=28 N=434719 d=1
+  RESULT k=28 N=469214 d=1
+  RESULT k=28 N=1285213 d=1
+  RESULT k=28 N=1285214 d=1
+  RESULT k=28 N=1352093 d=1
+  RESULT k=28 N=2713213 d=1
+  RESULT k=28 N=2713214 d=1
+  RESULT k=28 N=16046653 d=1
+  RESULT k=28 N=22465309 d=1
+  RESULT k=28 N=70204063 d=1
+  RESULT k=28 N=187210813 d=1
+  RESULT k=28 N=187210814 d=1
+k=29 candidates=9916 good=29 posdef_hits=1 overflow=0 COMPLETE
+CERT k=29 ndiv=9916 sigma=30126775260 maxdiv=1163381400 nposdef=29 nhits=1 maxhits=100000
+  RESULT k=29 N=29 d=29
+k=30 candidates=12880 good=67 posdef_hits=10 overflow=0 COMPLETE
+CERT k=30 ndiv=12880 sigma=65683669104 maxdiv=2326762800 nposdef=67 nhits=10 maxhits=100000
+  RESULT k=30 N=30 d=30
+  RESULT k=30 N=31 d=29
+  RESULT k=30 N=3834687 d=1
+  RESULT k=30 N=4750206 d=1
+  RESULT k=30 N=13572799 d=1
+  RESULT k=30 N=17235294 d=1
+  RESULT k=30 N=26613311 d=1
+  RESULT k=30 N=40820414 d=1
+  RESULT k=30 N=40820415 d=1
+  RESULT k=30 N=775587614 d=1
+k=31 candidates=9284 good=31 posdef_hits=1 overflow=0 COMPLETE
+CERT k=31 ndiv=9284 sigma=104538275392 maxdiv=4808643120 nposdef=31 nhits=1 maxhits=100000
+  RESULT k=31 N=31 d=31
+k=32 candidates=17604 good=34 posdef_hits=3 overflow=0 COMPLETE
+CERT k=32 ndiv=17604 sigma=296535960126 maxdiv=9617286240 nposdef=34 nhits=3 maxhits=100000
+  RESULT k=32 N=32 d=32
+  RESULT k=32 N=371942 d=1
+  RESULT k=32 N=1828859 d=1
+k=33 candidates=22984 good=36 posdef_hits=2 overflow=0 COMPLETE
+CERT k=33 ndiv=22984 sigma=630660943872 maxdiv=19835652870 nposdef=36 nhits=2 maxhits=100000
+  RESULT k=33 N=33 d=33
+  RESULT k=33 N=6459 d=3
+k=34 candidates=25192 good=36 posdef_hits=3 overflow=0 COMPLETE
+CERT k=34 ndiv=25192 sigma=1285523830764 maxdiv=39671305740 nposdef=36 nhits=3 maxhits=100000
+  RESULT k=34 N=34 d=34
+  RESULT k=34 N=69614 d=1
+  RESULT k=34 N=657719 d=1
+k=35 candidates=33320 good=37 posdef_hits=3 overflow=0 COMPLETE
+CERT k=35 ndiv=33320 sigma=2721180481440 maxdiv=81676217700 nposdef=37 nhits=3 maxhits=100000
+  RESULT k=35 N=35 d=35
+  RESULT k=35 N=236663 d=1
+  RESULT k=35 N=1869047 d=1
+k=36 candidates=47114 good=85 posdef_hits=16 overflow=0 COMPLETE
+CERT k=36 ndiv=47114 sigma=6170687737622 maxdiv=163352435400 nposdef=85 nhits=16 maxhits=100000
+  RESULT k=36 N=36 d=36
+  RESULT k=36 N=37 d=35
+  RESULT k=36 N=239797 d=1
+  RESULT k=36 N=336621 d=1
+  RESULT k=36 N=1828863 d=1
+  RESULT k=36 N=1869047 d=1
+  RESULT k=36 N=4352423 d=1
+  RESULT k=36 N=69537661 d=1
+  RESULT k=36 N=69537662 d=1
+  RESULT k=36 N=97582118 d=1
+  RESULT k=36 N=261813614 d=1
+  RESULT k=36 N=300402671 d=1
+  RESULT k=36 N=1296447917 d=1
+  RESULT k=36 N=1296447918 d=1
+  RESULT k=36 N=2634716718 d=1
+  RESULT k=36 N=7425110718 d=1
+k=37 candidates=38984 good=37 posdef_hits=1 overflow=0 COMPLETE
+CERT k=37 ndiv=38984 sigma=11363504025104 maxdiv=335780006100 nposdef=37 nhits=1 maxhits=100000
+  RESULT k=37 N=37 d=37
+k=38 candidates=42656 good=39 posdef_hits=2 overflow=0 COMPLETE
+CERT k=38 ndiv=42656 sigma=23407865507480 maxdiv=671560012200 nposdef=39 nhits=2 maxhits=100000
+  RESULT k=38 N=38 d=38
+  RESULT k=38 N=40465463 d=1
+k=39 candidates=48536 good=44 posdef_hits=6 overflow=0 COMPLETE
+CERT k=39 ndiv=48536 sigma=46264970047632 maxdiv=1378465288200 nposdef=44 nhits=6 maxhits=100000
+  RESULT k=39 N=39 d=39
+  RESULT k=39 N=5776999 d=1
+  RESULT k=39 N=13161839 d=1
+  RESULT k=39 N=151479719 d=1
+  RESULT k=39 N=228986799 d=1
+  RESULT k=39 N=11732392319 d=1
+k=40 candidates=70864 good=88 posdef_hits=11 overflow=0 COMPLETE
+CERT k=40 ndiv=70864 sigma=105047291472660 maxdiv=2756930576400 nposdef=88 nhits=11 maxhits=100000
+  RESULT k=40 N=40 d=40
+  RESULT k=40 N=41 d=39
+  RESULT k=40 N=96620 d=1
+  RESULT k=40 N=4171067 d=1
+  RESULT k=40 N=37396798 d=1
+  RESULT k=40 N=117929965 d=1
+  RESULT k=40 N=228986798 d=1
+  RESULT k=40 N=652046569 d=1
+  RESULT k=40 N=698703290 d=1
+  RESULT k=40 N=18379537195 d=1
+  RESULT k=40 N=18379537196 d=1
+k=41 candidates=54788 good=42 posdef_hits=2 overflow=0 COMPLETE
+CERT k=41 ndiv=54788 sigma=191080701789852 maxdiv=5651707681620 nposdef=42 nhits=2 maxhits=100000
+  RESULT k=41 N=41 d=41
+  RESULT k=41 N=3017321 d=1
+k=42 candidates=86448 good=85 posdef_hits=3 overflow=0 COMPLETE
+CERT k=42 ndiv=86448 sigma=445269333662016 maxdiv=11303415363240 nposdef=85 nhits=3 maxhits=100000
+  RESULT k=42 N=42 d=42
+  RESULT k=42 N=43 d=41
+  RESULT k=42 N=96622 d=2
+k=43 candidates=63300 good=43 posdef_hits=1 overflow=0 COMPLETE
+CERT k=43 ndiv=63300 sigma=784027724646232 maxdiv=23145088600920 nposdef=43 nhits=1 maxhits=100000
+  RESULT k=43 N=43 d=43
+k=44 candidates=83044 good=44 posdef_hits=1 overflow=0 COMPLETE
+CERT k=44 ndiv=83044 sigma=1705068812307336 maxdiv=46290177201840 nposdef=44 nhits=1 maxhits=100000
+  RESULT k=44 N=44 d=44
+k=45 candidates=124948 good=45 posdef_hits=1 overflow=0 COMPLETE
+CERT k=45 ndiv=124948 sigma=3668389832961804 maxdiv=94684453367400 nposdef=45 nhits=1 maxhits=100000
+  RESULT k=45 N=45 d=45
+k=46 candidates=123272 good=92 posdef_hits=3 overflow=0 COMPLETE
+CERT k=46 ndiv=123272 sigma=7080211744831728 maxdiv=189368906734800 nposdef=92 nhits=3 maxhits=100000
+  RESULT k=46 N=46 d=46
+  RESULT k=46 N=47 d=45
+  RESULT k=46 N=692222 d=1
+k=47 candidates=81924 good=47 posdef_hits=1 overflow=0 COMPLETE
+CERT k=47 ndiv=81924 sigma=11772158191647072 maxdiv=386971244197200 nposdef=47 nhits=1 maxhits=100000
+  RESULT k=47 N=47 d=47
+k=48 candidates=138044 good=49 posdef_hits=2 overflow=0 COMPLETE
+CERT k=48 ndiv=138044 sigma=27811158776182136 maxdiv=773942488394400 nposdef=49 nhits=2 maxhits=100000
+  RESULT k=48 N=48 d=48
+  RESULT k=48 N=26687672013624 d=1
+k=49 candidates=148794 good=49 posdef_hits=1 overflow=0 COMPLETE
+CERT k=49 ndiv=148794 sigma=54957637307477802 maxdiv=1580132580471900 nposdef=49 nhits=1 maxhits=100000
+  RESULT k=49 N=49 d=49
+k=50 candidates=208344 good=50 posdef_hits=1 overflow=0 COMPLETE
+CERT k=50 ndiv=208344 sigma=121587841899627852 maxdiv=3160265160943800 nposdef=50 nhits=1 maxhits=100000
+  RESULT k=50 N=50 d=50
+k=51 candidates=266216 good=51 posdef_hits=1 overflow=0 COMPLETE
+CERT k=51 ndiv=266216 sigma=263961132105279456 maxdiv=6446940928325352 nposdef=51 nhits=1 maxhits=100000
+  RESULT k=51 N=51 d=51
+k=52 candidates=338356 good=108 posdef_hits=7 overflow=0 COMPLETE
+CERT k=52 ndiv=338356 sigma=524923631160633628 maxdiv=12893881856650704 nposdef=108 nhits=7 maxhits=100000
+  RESULT k=52 N=52 d=52
+  RESULT k=52 N=53 d=51
+  RESULT k=52 N=17692343 d=1
+  RESULT k=52 N=23836084 d=1
+  RESULT k=52 N=364728823 d=1
+  RESULT k=52 N=2083691314934 d=1
+  RESULT k=52 N=25081469531324 d=1
+k=53 candidates=235196 good=53 posdef_hits=1 overflow=0 COMPLETE
+CERT k=53 ndiv=235196 sigma=876325488532855812 maxdiv=26283682246249512 nposdef=53 nhits=1 maxhits=100000
+  RESULT k=53 N=53 d=53
+k=54 candidates=437584 good=54 posdef_hits=1 overflow=0 COMPLETE
+CERT k=54 ndiv=437584 sigma=2287594975848812880 maxdiv=52567364492499024 nposdef=54 nhits=1 maxhits=100000
+  RESULT k=54 N=54 d=54
+k=55 candidates=515592 good=55 posdef_hits=1 overflow=0 COMPLETE
+CERT k=55 ndiv=515592 sigma=90158807320216594 maxdiv=107081668410646160 nposdef=55 nhits=1 maxhits=100000
+  RESULT k=55 N=55 d=55
+k=56 candidates=740176 good=56 posdef_hits=1 overflow=0 COMPLETE
+CERT k=56 ndiv=740176 sigma=848295701328626228 maxdiv=214163336821292320 nposdef=56 nhits=1 maxhits=100000
+  RESULT k=56 N=56 d=56
+k=57 candidates=786632 good=60 posdef_hits=4 overflow=0 COMPLETE
+CERT k=57 ndiv=786632 sigma=1210461086750042792 maxdiv=435975364243345080 nposdef=60 nhits=4 maxhits=100000
+  RESULT k=57 N=57 d=57
+  RESULT k=57 N=561133817 d=1
+  RESULT k=57 N=618031933 d=1
+  RESULT k=57 N=498565957819 d=1
+k=58 candidates=810408 good=126 posdef_hits=13 overflow=0 COMPLETE
+CERT k=58 ndiv=810408 sigma=555178911197551364 maxdiv=871950728486690160 nposdef=126 nhits=13 maxhits=100000
+  RESULT k=58 N=58 d=58
+  RESULT k=58 N=59 d=57
+  RESULT k=58 N=16794619 d=1
+  RESULT k=58 N=28676734 d=1
+  RESULT k=58 N=1589319934 d=1
+  RESULT k=58 N=2052428219 d=1
+  RESULT k=58 N=2385269114 d=1
+  RESULT k=58 N=4398350459 d=1
+  RESULT k=58 N=12678949498 d=1
+  RESULT k=58 N=12678949499 d=1
+  RESULT k=58 N=42659680319 d=1
+  RESULT k=58 N=498565957819 d=1
+  RESULT k=58 N=8251483160059 d=1
+k=59 candidates=562868 good=60 posdef_hits=2 overflow=0 COMPLETE
+CERT k=59 ndiv=562868 sigma=1815387829302046145 maxdiv=1773968723472921360 nposdef=60 nhits=2 maxhits=100000
+  RESULT k=59 N=59 d=59
+  RESULT k=59 N=12678949499 d=1
+k=60 candidates=1043944 good=119 posdef_hits=2 overflow=0 COMPLETE
+CERT k=60 ndiv=1043944 sigma=1137168564936648922 maxdiv=3547937446945842720 nposdef=119 nhits=2 maxhits=100000
+  RESULT k=60 N=60 d=60
+  RESULT k=60 N=61 d=59
+k=61 candidates=701652 good=61 posdef_hits=1 overflow=0 COMPLETE
+CERT k=61 ndiv=701652 sigma=411351116225115022 maxdiv=7214139475456546864 nposdef=61 nhits=1 maxhits=100000
+  RESULT k=61 N=61 d=61
+k=62 candidates=695384 good=62 posdef_hits=1 overflow=0 COMPLETE
+CERT k=62 ndiv=695384 sigma=126248379118348313 maxdiv=14428278950913093728 nposdef=62 nhits=1 maxhits=100000
+  RESULT k=62 N=62 d=62
+k=63 candidates=724300 good=63 posdef_hits=1 overflow=0 COMPLETE
+CERT k=63 ndiv=724300 sigma=2007870933676397678 maxdiv=29321986255081448544 nposdef=63 nhits=1 maxhits=100000
+  RESULT k=63 N=63 d=63
+k=64 candidates=1383018 good=64 posdef_hits=1 overflow=0 COMPLETE
+CERT k=64 ndiv=1383018 sigma=573215986066217616 maxdiv=58643972510162897088 nposdef=64 nhits=1 maxhits=100000
+  RESULT k=64 N=64 d=64
+k=65 candidates=1933792 good=68 posdef_hits=4 overflow=0 COMPLETE
+CERT k=65 ndiv=1933792 sigma=1456810766213536128 maxdiv=119120569161268384710 nposdef=68 nhits=4 maxhits=100000
+  RESULT k=65 N=65 d=65
+  RESULT k=65 N=113642398319 d=1
+  RESULT k=65 N=215662310621 d=1
+  RESULT k=65 N=1748704870373 d=1
+k=66 candidates=2759888 good=133 posdef_hits=4 overflow=0 COMPLETE
+CERT k=66 ndiv=2759888 sigma=1115209132227183380 maxdiv=238241138322536769420 nposdef=133 nhits=4 maxhits=100000
+  RESULT k=66 N=66 d=66
+  RESULT k=66 N=67 d=65
+  RESULT k=66 N=138143173371874 d=1
+  RESULT k=66 N=345496076602971874 d=1
+k=67 candidates=2101508 good=67 posdef_hits=1 overflow=0 COMPLETE
+CERT k=67 ndiv=2101508 sigma=1218560398746914062 maxdiv=483701705079089804580 nposdef=67 nhits=1 maxhits=100000
+  RESULT k=67 N=67 d=67
+k=68 candidates=2406468 good=68 posdef_hits=1 overflow=0 COMPLETE
+CERT k=68 ndiv=2406468 sigma=732356579625345207 maxdiv=967403410158179609160 nposdef=68 nhits=1 maxhits=100000
+  RESULT k=68 N=68 d=68
+k=69 candidates=2840888 good=69 posdef_hits=1 overflow=0 COMPLETE
+CERT k=69 ndiv=2840888 sigma=334004855934502243 maxdiv=1963259861791599795060 nposdef=69 nhits=1 maxhits=100000
+  RESULT k=69 N=69 d=69
+k=70 candidates=3769808 good=143 posdef_hits=6 overflow=0 COMPLETE
+CERT k=70 ndiv=3769808 sigma=938753735274703713 maxdiv=3926519723583199590120 nposdef=143 nhits=6 maxhits=100000
+  RESULT k=70 N=70 d=70
+  RESULT k=70 N=71 d=69
+  RESULT k=70 N=6910212567374 d=1
+  RESULT k=70 N=153619118501974 d=1
+  RESULT k=70 N=1700140546689622 d=1
+  RESULT k=70 N=314071326474420095 d=1
+k=71 candidates=2579620 good=71 posdef_hits=1 overflow=0 COMPLETE
+CERT k=71 ndiv=2579620 sigma=1348585492118535212 maxdiv=7965225724983062025672 nposdef=71 nhits=1 maxhits=100000
+  RESULT k=71 N=71 d=71
+k=72 candidates=4418952 good=143 posdef_hits=2 overflow=0 COMPLETE
+CERT k=72 ndiv=4418952 sigma=2262114102675841484 maxdiv=15930451449966124051344 nposdef=143 nhits=2 maxhits=100000
+  RESULT k=72 N=72 d=72
+  RESULT k=72 N=73 d=71
+k=73 candidates=3255548 good=73 posdef_hits=1 overflow=0 COMPLETE
+CERT k=73 ndiv=3255548 sigma=1577207577669950648 maxdiv=32303415440209084881892 nposdef=73 nhits=1 maxhits=100000
+  RESULT k=73 N=73 d=73
+k=74 candidates=2907832 good=74 posdef_hits=1 overflow=0 COMPLETE
+CERT k=74 ndiv=2907832 sigma=378323907259192349 maxdiv=64606830880418169763784 nposdef=74 nhits=1 maxhits=100000
+  RESULT k=74 N=74 d=74
+k=75 candidates=4727820 good=75 posdef_hits=1 overflow=0 COMPLETE
+CERT k=75 ndiv=4727820 sigma=76536334980594284 maxdiv=130959792325171965737400 nposdef=75 nhits=1 maxhits=100000
+  RESULT k=75 N=75 d=75
+k=76 candidates=5549620 good=76 posdef_hits=1 overflow=0 COMPLETE
+CERT k=76 ndiv=5549620 sigma=390269996800593953 maxdiv=261919584650343931474800 nposdef=76 nhits=1 maxhits=100000
+  RESULT k=76 N=76 d=76
+k=77 candidates=6312408 good=77 posdef_hits=1 overflow=0 COMPLETE
+CERT k=77 ndiv=6312408 sigma=649532550985257177 maxdiv=530731789949381124304200 nposdef=77 nhits=1 maxhits=100000
+  RESULT k=77 N=77 d=77
+k=78 candidates=9921616 good=156 posdef_hits=3 overflow=0 COMPLETE
+CERT k=78 ndiv=9921616 sigma=1971911807804365296 maxdiv=1061463579898762248608400 nposdef=156 nhits=3 maxhits=100000
+  RESULT k=78 N=78 d=78
+  RESULT k=78 N=79 d=77
+  RESULT k=78 N=47229486938863 d=1
+k=79 candidates=6579876 good=79 posdef_hits=1 overflow=0 COMPLETE
+CERT k=79 ndiv=6579876 sigma=289809064331311258 maxdiv=2150144174666723529232400 nposdef=79 nhits=1 maxhits=100000
+  RESULT k=79 N=79 d=79
+k=80 candidates=8790684 good=80 posdef_hits=1 overflow=0 COMPLETE
+CERT k=80 ndiv=8790684 sigma=1458366840474997058 maxdiv=4300288349333447058464800 nposdef=80 nhits=1 maxhits=100000
+  RESULT k=80 N=80 d=80
+k=81 candidates=14395870 good=81 posdef_hits=1 overflow=0 COMPLETE
+CERT k=81 ndiv=14395870 sigma=979857339351037067 maxdiv=8708083907400230293391220 nposdef=81 nhits=1 maxhits=100000
+  RESULT k=81 N=81 d=81
+k=82 candidates=14273016 good=163 posdef_hits=2 overflow=0 COMPLETE
+CERT k=82 ndiv=14273016 sigma=693020512189007098 maxdiv=17416167814800460586782440 nposdef=163 nhits=2 maxhits=100000
+  RESULT k=82 N=82 d=82
+  RESULT k=82 N=83 d=81
+k=83 candidates=11199356 good=83 posdef_hits=1 overflow=0 COMPLETE
+CERT k=83 ndiv=11199356 sigma=1618159020663809834 maxdiv=35257120210449712895193720 nposdef=83 nhits=1 maxhits=100000
+  RESULT k=83 N=83 d=83
+k=84 candidates=15369368 good=84 posdef_hits=1 overflow=0 COMPLETE
+CERT k=84 ndiv=15369368 sigma=383065203427533484 maxdiv=70514240420899425790387440 nposdef=84 nhits=1 maxhits=100000
+  RESULT k=84 N=84 d=84
+k=85 candidates=19279784 good=85 posdef_hits=1 overflow=0 COMPLETE
+CERT k=85 ndiv=19279784 sigma=45543819158867542 maxdiv=142707391328010742671022200 nposdef=85 nhits=1 maxhits=100000
+  RESULT k=85 N=85 d=85
+k=86 candidates=18790952 good=86 posdef_hits=1 overflow=0 COMPLETE
+CERT k=86 ndiv=18790952 sigma=406988691590508824 maxdiv=285414782656021485342044400 nposdef=86 nhits=1 maxhits=100000
+  RESULT k=86 N=86 d=86
+k=87 candidates=18066920 good=87 posdef_hits=1 overflow=0 COMPLETE
+CERT k=87 ndiv=18066920 sigma=2287841009586895708 maxdiv=577467118397066726157159600 nposdef=87 nhits=1 maxhits=100000
+  RESULT k=87 N=87 d=87
+k=88 candidates=27782864 good=175 posdef_hits=2 overflow=0 COMPLETE
+CERT k=88 ndiv=27782864 sigma=328822678291877618 maxdiv=1154934236794133452314319200 nposdef=175 nhits=2 maxhits=100000
+  RESULT k=88 N=88 d=88
+  RESULT k=88 N=89 d=87
+k=89 candidates=20422660 good=89 posdef_hits=1 overflow=0 COMPLETE
+CERT k=89 ndiv=20422660 sigma=1714928936481263185 maxdiv=2336116978969951755817600200 nposdef=89 nhits=1 maxhits=100000
+  RESULT k=89 N=89 d=89
+k=90 candidates=29067592 good=90 posdef_hits=1 overflow=0 COMPLETE
+CERT k=90 ndiv=29067592 sigma=1842147610132722246 maxdiv=4672233957939903511635200400 nposdef=90 nhits=1 maxhits=100000
+  RESULT k=90 N=90 d=90
+k=91 candidates=38264392 good=91 posdef_hits=1 overflow=0 COMPLETE
+CERT k=91 ndiv=38264392 sigma=1693590477387253104 maxdiv=9448295337167360434640071920 nposdef=91 nhits=1 maxhits=100000
+  RESULT k=91 N=91 d=91
+k=92 candidates=46894300 good=92 posdef_hits=1 overflow=0 COMPLETE
+CERT k=92 ndiv=46894300 sigma=923756168098389877 maxdiv=18896590674334720869280143840 nposdef=92 nhits=1 maxhits=100000
+  RESULT k=92 N=92 d=92
+k=93 candidates=43287416 good=93 posdef_hits=1 overflow=0 COMPLETE
+CERT k=93 ndiv=43287416 sigma=1226673787280084877 maxdiv=38203976798111500887892464720 nposdef=93 nhits=1 maxhits=100000
+  RESULT k=93 N=93 d=93
+k=94 candidates=39685960 good=94 posdef_hits=1 overflow=0 COMPLETE
+CERT k=94 ndiv=39685960 sigma=2035948348154973372 maxdiv=76407953596223001775784929440 nposdef=94 nhits=1 maxhits=100000
+  RESULT k=94 N=94 d=94
+k=95 candidates=47552552 good=96 posdef_hits=2 overflow=0 COMPLETE
+CERT k=95 ndiv=47552552 sigma=1452831584513522884 maxdiv=154441608332791173802118474400 nposdef=96 nhits=2 maxhits=100000
+  RESULT k=95 N=95 d=95
+  RESULT k=95 N=216198140655426106847 d=1
+k=96 candidates=74957752 good=193 posdef_hits=4 overflow=0 COMPLETE
+CERT k=96 ndiv=74957752 sigma=865411241998178108 maxdiv=308883216665582347604236948800 nposdef=193 nhits=4 maxhits=100000
+  RESULT k=96 N=96 d=96
+  RESULT k=96 N=97 d=95
+  RESULT k=96 N=7097627778251372 d=1
+  RESULT k=96 N=803511397376448532847 d=1
+k=97 candidates=53477268 good=97 posdef_hits=1 overflow=0 COMPLETE
+CERT k=97 ndiv=53477268 sigma=1506265723764451321 maxdiv=624201500345030994116895500700 nposdef=97 nhits=1 maxhits=100000
+  RESULT k=97 N=97 d=97
+k=98 candidates=69515508 good=98 posdef_hits=1 overflow=0 COMPLETE
+CERT k=98 ndiv=69515508 sigma=159157433759136895 maxdiv=1248403000690061988233791001400 nposdef=98 nhits=1 maxhits=100000
+  RESULT k=98 N=98 d=98
+k=99 candidates=91738220 good=99 posdef_hits=1 overflow=0 COMPLETE
+CERT k=99 ndiv=91738220 sigma=309644694029187449 maxdiv=2522283613639104833370312431400 nposdef=99 nhits=1 maxhits=100000
+  RESULT k=99 N=99 d=99
+k=100 candidates=154115874 good=200 posdef_hits=3 overflow=0 COMPLETE
+CERT k=100 ndiv=154115874 sigma=1002454783116452459 maxdiv=5044567227278209666740624862800 nposdef=200 nhits=3 maxhits=100000
+  RESULT k=100 N=100 d=100
+  RESULT k=100 N=101 d=99
+  RESULT k=100 N=121557162475124854 d=1
+k=101 candidates=116593544 good=101 posdef_hits=1 overflow=0 COMPLETE
+CERT k=101 ndiv=116593544 sigma=1530764150386172620 maxdiv=10190025799101983526816062222856 nposdef=101 nhits=1 maxhits=100000
+  RESULT k=101 N=101 d=101
+k=102 candidates=153063120 good=203 posdef_hits=2 overflow=0 COMPLETE
+CERT k=102 ndiv=153063120 sigma=1916519425860262711 maxdiv=20380051598203967053632124445712 nposdef=203 nhits=2 maxhits=100000
+  RESULT k=102 N=102 d=102
+  RESULT k=102 N=103 d=101
+k=103 candidates=110855796 good=103 posdef_hits=1 overflow=0 COMPLETE
+CERT k=103 ndiv=110855796 sigma=231617957677348533 maxdiv=41159712051274678559296251331536 nposdef=103 nhits=1 maxhits=100000
+  RESULT k=103 N=103 d=103
+k=104 candidates=164797616 good=104 posdef_hits=1 overflow=0 COMPLETE
+CERT k=104 ndiv=164797616 sigma=573016892400767293 maxdiv=82319424102549357118592502663072 nposdef=104 nhits=1 maxhits=100000
+  RESULT k=104 N=104 d=104
+k=105 candidates=217832784 good=105 posdef_hits=1 overflow=0 COMPLETE
+CERT k=105 ndiv=217832784 sigma=291858896335370279 maxdiv=166221914053224663412542553454280 nposdef=105 nhits=1 maxhits=100000
+  RESULT k=105 N=105 d=105
+k=106 candidates=196988744 good=212 posdef_hits=3 overflow=0 COMPLETE
+CERT k=106 ndiv=196988744 sigma=464561700961539276 maxdiv=332443828106449326825085106908560 nposdef=212 nhits=3 maxhits=100000
+  RESULT k=106 N=106 d=106
+  RESULT k=106 N=107 d=105
+  RESULT k=106 N=275204387105968945551700859 d=1
+k=107 candidates=136091220 good=107 posdef_hits=1 overflow=0 COMPLETE
+CERT k=107 ndiv=136091220 sigma=2277802698868763072 maxdiv=671160181271510905099700121494640 nposdef=107 nhits=1 maxhits=100000
+  RESULT k=107 N=107 d=107
+k=108 candidates=202401832 good=215 posdef_hits=2 overflow=0 COMPLETE
+CERT k=108 ndiv=202401832 sigma=1070901017494801899 maxdiv=1342320362543021810199400242989280 nposdef=215 nhits=2 maxhits=100000
+  RESULT k=108 N=108 d=108
+  RESULT k=108 N=109 d=107
+k=109 candidates=143889540 good=109 posdef_hits=1 overflow=0 COMPLETE
+CERT k=109 ndiv=143889540 sigma=255024972713565511 maxdiv=2709498509577581061328419008996880 nposdef=109 nhits=1 maxhits=100000
+  RESULT k=109 N=109 d=109
+k=110 candidates=227541904 good=110 posdef_hits=1 overflow=0 COMPLETE
+CERT k=110 ndiv=227541904 sigma=1589382363156370130 maxdiv=5418997019155162122656838017993760 nposdef=110 nhits=1 maxhits=100000
+  RESULT k=110 N=110 d=110
+k=111 candidates=197270280 good=111 posdef_hits=1 overflow=0 COMPLETE
+CERT k=111 ndiv=197270280 sigma=940001480366332002 maxdiv=10936521256840418102089254909041952 nposdef=111 nhits=1 maxhits=100000
+  RESULT k=111 N=111 d=111
+k=112 candidates=334575716 good=223 posdef_hits=2 overflow=0 COMPLETE
+CERT k=112 ndiv=334575716 sigma=145140488628033046 maxdiv=21873042513680836204178509818083904 nposdef=223 nhits=2 maxhits=100000
+  RESULT k=112 N=112 d=112
+  RESULT k=112 N=113 d=111
+k=113 candidates=237083116 good=113 posdef_hits=1 overflow=0 COMPLETE
+CERT k=113 ndiv=237083116 sigma=1551455137008478213 maxdiv=44136675072248830197717350168633592 nposdef=113 nhits=1 maxhits=100000
+  RESULT k=113 N=113 d=113
+k=114 candidates=289638928 good=114 posdef_hits=1 overflow=0 COMPLETE
+CERT k=114 ndiv=289638928 sigma=561483542163376998 maxdiv=88273350144497660395434700337267184 nposdef=114 nhits=1 maxhits=100000
+  RESULT k=114 N=114 d=114
+k=115 candidates=350553800 good=115 posdef_hits=1 overflow=0 COMPLETE
+CERT k=115 ndiv=350553800 sigma=1729528944979829939 maxdiv=178095355554688262201315623487468880 nposdef=115 nhits=1 maxhits=100000
+  RESULT k=115 N=115 d=115
+k=116 candidates=412945724 good=116 posdef_hits=1 overflow=0 COMPLETE
+CERT k=116 ndiv=412945724 sigma=367715482396312479 maxdiv=356190711109376524402631246974937760 nposdef=116 nhits=1 maxhits=100000
+  RESULT k=116 N=116 d=116
+k=117 candidates=497974868 good=117 posdef_hits=1 overflow=0 COMPLETE
+CERT k=117 ndiv=497974868 sigma=710374583831439117 maxdiv=718522641375811264743238894759788240 nposdef=117 nhits=1 maxhits=100000
+  RESULT k=117 N=117 d=117
+k=118 candidates=450090312 good=118 posdef_hits=1 overflow=0 COMPLETE
+CERT k=118 ndiv=450090312 sigma=2180280799847596056 maxdiv=1437045282751622529486477789519576480 nposdef=118 nhits=1 maxhits=100000
+  RESULT k=118 N=118 d=118
+k=119 candidates=491117064 good=119 posdef_hits=1 overflow=0 COMPLETE
+CERT k=119 ndiv=491117064 sigma=51007108069039769 maxdiv=2898447265210899678116794185641179680 nposdef=119 nhits=1 maxhits=100000
+  RESULT k=119 N=119 d=119
+k=120 candidates=983847584 good=120 posdef_hits=1 overflow=0 COMPLETE
+CERT k=120 ndiv=983847584 sigma=283062310607923038 maxdiv=5796894530421799356233588371282359360 nposdef=120 nhits=1 maxhits=100000
+  RESULT k=120 N=120 d=120
+k=121 candidates=976116870 good=121 posdef_hits=1 overflow=0 COMPLETE
+CERT k=121 ndiv=976116870 sigma=638590890696111218 maxdiv=11690403969683962035071069882086091376 nposdef=121 nhits=1 maxhits=100000
+  RESULT k=121 N=121 d=121
+k=122 candidates=881274720 good=122 posdef_hits=1 overflow=0 COMPLETE
+CERT k=122 ndiv=881274720 sigma=91841179751491914 maxdiv=23380807939367924070142139764172182752 nposdef=122 nhits=1 maxhits=100000
+  RESULT k=122 N=122 d=122
+k=123 candidates=775822936 good=123 posdef_hits=1 overflow=0 COMPLETE
+CERT k=123 ndiv=775822936 sigma=642700150913349155 maxdiv=47144907812168109190614478540871778336 nposdef=123 nhits=1 maxhits=100000
+  RESULT k=123 N=123 d=123
+k=124 candidates=943110444 good=124 posdef_hits=1 overflow=0 COMPLETE
+CERT k=124 ndiv=943110444 sigma=1676197205582631765 maxdiv=94289815624336218381228957081743556672 nposdef=124 nhits=1 maxhits=100000
+  RESULT k=124 N=124 d=124
+k=125 candidates=1124262712 good=125 posdef_hits=1 overflow=0 COMPLETE
+CERT k=125 ndiv=1124262712 sigma=53334013507179137 maxdiv=190100434726484311252477736051902332000 nposdef=125 nhits=1 maxhits=100000
+  RESULT k=125 N=125 d=125
